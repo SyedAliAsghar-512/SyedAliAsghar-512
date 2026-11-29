@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:7C3AED&height=180&section=header&text=Syed%20Ali%20Asghar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%40%20StreakSphere%20%E2%80%A2%20React%20Native%20%26%20Full-Stack%20Engineer&descAlignY=58&descSize=16"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Founder+%26+CEO+%40+StreakSphere;React+Native+%26+Node.js+Engineer;Shipped+to+Google+Play+%2B+Web;BS+Artificial+Intelligence+%40+NUST;Open+to+remote+roles&center=true&width=800&height=45&font=Fira%20Code&pause=1000&color=F97316&vCenter=true"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Syed+Ali+Asghar;Founder+%26+CEO+%40+StreakSphere;React+Native+%26+Node.js+Engineer;Shipped+to+Google+Play+%2B+Web;BS+Artificial+Intelligence+%40+NUST;Open+to+remote+roles&center=true&width=800&height=45&font=Fira%20Code&pause=1000&color=F97316&vCenter=true"/>
 </p>
 
 <p align="center">
@@ -117,9 +113,6 @@ Explore more ➡️ [All repositories](https://github.com/SyedAliAsghar-512?tab=
   <img src="https://streak-stats.demolab.com?user=SyedAliAsghar-512&theme=tokyonight&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedAliAsghar-512&theme=tokyo-night&hide_border=true&area=true&color=F97316&line=7C3AED&point=ffffff" alt="Contribution graph"/>
-</p>
 
 ---
 
